@@ -1,0 +1,2 @@
+git branch branch-name source-branch-name --> from which branch do you want your new branch to be based on.
+git checkout -b branch-name --> to create a branch and immediately move towards it
